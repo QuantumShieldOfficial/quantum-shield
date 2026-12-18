@@ -1,4 +1,4 @@
-![Quantum Shield](banner.png)
+![Quantum Shield Privacy Wallet — Monero, Zcash, Base and post-quantum research](privacy-wallet-banner.png)
 
 # Quantum Shield Privacy Wallet
 
@@ -51,6 +51,10 @@ Swap functionality and a website-signing provider are not included in the curren
 
 Our long-term research includes post-quantum readiness. The wallet does not change the underlying blockchains' cryptography or provide a current guarantee of quantum-resistant transactions.
 
+## Privacy policy
+
+Read our [wallet privacy policy](https://quantumsshield.com/wallet/preview/privacy.html) for how local wallet storage, network providers and optional creator or UID features handle data. Privacy questions and product support: **admin@quantumsshield.com**.
+
 ## Help and feedback
 
 - [Create your wallet](https://quantumsshield.com/wallet/docs/#create)
@@ -59,7 +63,7 @@ Our long-term research includes post-quantum readiness. The wallet does not chan
 - [Fees and network costs](https://quantumsshield.com/wallet/docs/#fees)
 - [Privacy guide](https://quantumsshield.com/wallet/docs/#privacy)
 - [Troubleshooting](https://quantumsshield.com/wallet/docs/#help)
-- Product support: **chris@quantumsshield.com**
+- Product support: **admin@quantumsshield.com**
 
 Never post recovery phrases, private keys, passwords or viewing keys in a GitHub issue or send them to support.
 
