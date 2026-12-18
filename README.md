@@ -1,4 +1,4 @@
-![Quantum Shield — Check the risk. See the evidence.](banner.png)
+![Quantum Shield Privacy Wallet — Monero, Zcash, Base and post-quantum research](privacy-wallet-banner.png)
 
 # Quantum Shield
 
@@ -55,6 +55,8 @@ An unflagged result is not proof of safety. Website review does not execute ever
 
 - [Privacy Wallet overview and Chrome extension](PRIVACY-WALLET.md)
 - [Wallet user guide](https://quantumsshield.com/wallet/docs/)
+- [Wallet privacy policy](https://quantumsshield.com/wallet/preview/privacy.html)
+- Product support: **admin@quantumsshield.com**
 - [White paper](WHITEPAPER.md)
 - [Product roadmap](ROADMAP.md)
 - [Public API guide](API-GUIDE.md)
