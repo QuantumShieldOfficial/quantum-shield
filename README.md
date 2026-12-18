@@ -2,13 +2,38 @@
 
 # Quantum Shield
 
-**Website risk checks. Multichain wallet insights. Evidence you can inspect.**
+**Privacy Wallet · Chrome extension · Web wallet · Security tools**
 
 [Website](https://quantumsshield.com/) · [X](https://x.com/quantumsshield) · [Telegram Chat](https://t.me/QuntumsShield) · [Telegram Channel](https://t.me/QuntumShield)
 
-Public tools for examining suspicious websites and understanding on-chain wallet data.
+Quantum Shield brings together a privacy-focused, self-custodial wallet and public security tools for examining websites and on-chain data.
 
 [Use Quantum Shield](https://quantumsshield.com/) · [Safety Center](https://quantumsshield.com/safety) · [Wallet tools](https://quantumsshield.com/tools) · [White paper](WHITEPAPER.md)
+
+## Quantum Shield Privacy Wallet
+
+**A privacy-focused, self-custodial wallet experience for your browser.**
+
+Monero and Zcash are at the centre of our wallet development, with secondary Base support. Use the compact Chrome extension or explore the web wallet, with guides for recovery, networks, assets and privacy.
+
+**[Chrome extension ↗](https://chromewebstore.google.com/detail/quantum-shield-privacy-wa/fgkbgbfglpelglmfajgdefhgpiihakae) · [Open web wallet ↗](https://quantumsshield.com/wallet/preview/) · [Wallet guide ↗](https://quantumsshield.com/wallet/docs/)**
+
+| Wallet experience | Explore |
+| --- | --- |
+| Ownership & recovery | Create or restore a wallet, protect it with a password and keep an encrypted backup. |
+| Networks & assets | Switch networks, review balances and activity, and manage supported assets. |
+| Privacy tools | Learn about Monero privacy and Zcash shielded addresses, memos and viewing keys. |
+| Creator connection | Create an ambassador profile, share a personal referral link and follow reviewed points. |
+
+**Release scope:** The wallet is in beta. Chrome Store and web releases can differ; check the [current guide](https://quantumsshield.com/wallet/docs/#welcome) for supported operations and transfer availability. Base transactions remain public; post-quantum protection is a research direction, not a current guarantee.
+
+[Wallet overview](https://quantumsshield.com/wallet/) · [Ambassador programme](https://quantumsshield.com/ambassadors/)
+
+---
+
+[Read the Privacy Wallet overview](PRIVACY-WALLET.md)
+
+The **Privacy Wallet** manages a wallet; the **Wallet Scanner** below is a separate read-only tool for public blockchain data.
 
 ## What you can use today
 
@@ -28,6 +53,8 @@ An unflagged result is not proof of safety. Website review does not execute ever
 
 ## Documentation
 
+- [Privacy Wallet overview and Chrome extension](PRIVACY-WALLET.md)
+- [Wallet user guide](https://quantumsshield.com/wallet/docs/)
 - [White paper](WHITEPAPER.md)
 - [Product roadmap](ROADMAP.md)
 - [Public API guide](API-GUIDE.md)
@@ -40,7 +67,7 @@ QUS is the planned service-payment token, with a planned total supply of **1,000
 
 ## What this repository contains
 
-This is Quantum Shield's public documentation and brand repository. It is not the deployable application source. Backend implementation, detection logic, private administration, infrastructure configuration, and credentials are intentionally excluded. The live service is available at [quantumsshield.com](https://quantumsshield.com/).
+This is Quantum Shield's public documentation and brand repository. It is not the deployable application source. The wallet extension implementation and packaged builds are not published in this repository. Backend implementation, detection logic, private administration, infrastructure configuration, and credentials are intentionally excluded. The live service is available at [quantumsshield.com](https://quantumsshield.com/).
 
 ## Feedback
 
